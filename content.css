@@ -1,0 +1,53 @@
+/* Greenlight - injected styles */
+
+/* Shorts always hidden */
+ytd-reel-shelf-renderer,
+ytd-shorts {
+  display: none !important;
+}
+
+/* Greenlight button */
+#greenlight-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 12px;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  vertical-align: middle;
+  white-space: nowrap;
+  user-select: none;
+  border: 2px solid #22c55e;
+  background: transparent;
+  color: #22c55e;
+  position: relative;
+  z-index: 100;
+}
+
+#greenlight-btn:hover:not(.gl-approved) {
+  background: #22c55e;
+  color: #fff;
+  transform: scale(1.03);
+  box-shadow: 0 0 12px rgba(34, 197, 94, 0.4);
+}
+
+#greenlight-btn.gl-approved {
+  border-color: #22c55e;
+  background: #22c55e;
+  color: #fff;
+  cursor: default;
+}
+
+#greenlight-btn .gl-icon {
+  font-size: 14px;
+  line-height: 1;
+}
+
+#greenlight-btn .gl-label {
+  letter-spacing: 0.01em;
+}
